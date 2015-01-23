@@ -1,1 +1,5 @@
-//ToDO
+This project deals with the creation of a autonomous navigation mechanism for a vehicle. This will enable the vehicle to navigate autonomously on a track. The track on which it can navigate will need to confirm to certain standards. Autonomous navigation is achieved by means of machine learning algorithms implemented using Neural Networks. 
+
+This project makes use of a modified RC (Remote Controlled) toy car as the 'Vehicle'. The 'Road' is created by making use of strips of paper to define a pathway of any shape and size on plain surface such as the floor. Both the Software and Hardware aspects involved in the project have been documented and made available.
+
+The reader is encouraged to go through the sections on the Wiki in the order they have been listed so as to get a comprehensive view of the entire project.
