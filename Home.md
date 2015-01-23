@@ -1,3 +1,8 @@
 Welcome to the AutonomousVehicle wiki!
 
-This Wiki elaborates on the architecture, design and other development aspects required for creating a vehicle which navigates autonomously. Autonomous Navigation is achieved through machine learning algorithms implemented using neural networks. 
+The Wiki elaborates on the architecture, design and other development aspects dealing with the project. 
+This project has been developed and maintained by Vikas Kollur Vijayakumar. I can be reached on:
+
+Email: kvvikas@yahoo.co.in
+LinkedIN: https://www.linkedin.com/pub/vikas-kollur-vijayakumar/23/325/a8
+Facebook:
