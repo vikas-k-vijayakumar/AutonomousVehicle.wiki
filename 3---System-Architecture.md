@@ -6,8 +6,8 @@ The above figure displays the System Architecture. Following components would be
 
 - **Sensor Receiver**: Receives transmitted sensory data and makes it available to the Neural Network as features
 - **Neural Network**: AI component, consists of two sub components
--  **Training**: Used only in Manual mode. Based on the supplied training data, tries 'learn' appropriate weights / activations for the Neural Network 
--  **Prediction**: Used only in Auto mode. Based on the supplied feature set, tries to predict the output using the available Neural Network
+  - **Training**: Used only in Manual mode. Based on the supplied training data, tries 'learn' appropriate weights / activations for the Neural Network 
+  - **Prediction**: Used only in Auto mode. Based on the supplied feature set, tries to predict the output using the available Neural Network
 - **Control Transmitter**: Transmits the vehicle control commands to the vehicle
 - **Control Receiver**: Receives the vehicle control commands from the transmitter and sends appropriate inputs to the propulsion system
 - **Propulsion System**: Propels the vehicle
