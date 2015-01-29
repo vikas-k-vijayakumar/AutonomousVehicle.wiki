@@ -1,3 +1,5 @@
+# Technical Components
+
 ![](https://github.com/vikas-k-vijayakumar/AutonomousVehicle/blob/master/Images/TechnicalArchitecture-Components.jpg)
 
 The above figure displays the various technical components which play the various roles defined for the system.
@@ -6,7 +8,7 @@ The above figure displays the various technical components which play the variou
 - **Android Application**: Makes use of the android device camera to capture videos and relays this information to the Sensor Receiver.
 
 - **Java Desktop Application**: Consists of the following sub components
-  - **SWT Module**: By primarily making use of SWT toolkit, Provide the GUI which will
+  - **SWT Module**: By primarily making use of SWT tool kit, Provide the GUI which will
     - Accept parameters from the user for the Sensor Transmitter and connect to it
     - Accept parameter from the user for Arduino micro controller component in Control Transmitter
     - Display the video transmitted by the Sensor
@@ -27,11 +29,18 @@ The above figure displays the various technical components which play the variou
 
 - **Arduino micro controller (Control Receiver)**: Receives navigation action input from the XBee Radio module component of Control Receiver on its RX pin and transmits the appropriate electrical signals to the propulsion system. The possible navigation actions are
   - **0**: Move forward by one unit.
-  - **1**: Move backward by one unit, currently not supported
-  - **2**: Turn right and move forward by one one unit
+  - **1**: Move backward by one unit, _currently not supported_
+  - **2**: Turn right and move forward by one unit
   - **3**: Turn left and move forward by one unit
   
 - **Propulsion System**: Propels the vehicle based on the signals received from the Arduino micro controller component of the Control Receiver. Has mainly the following components
-  - **L293D Dual H-Bridge**: An elctronic circuit which enables a voltage to be applied across a load in either direction, they allow the DC motors to run either forward or backward
-  - **Rear DC Motor**: Propels the vehice foward when running forward and backward when running backward
+  - **L293D Dual H-Bridge**: An electronic circuit which enables a voltage to be applied across a load in either direction, they allow the DC motors to run either forward or backward
+  - **Rear DC Motor**: Propels the vehicle forward when running forward and backward when running backward
   - **Front DC Motor** Turns the vehicle to the right when running forward and to the left when running backward, made possible because of mechanical components.
+
+
+# Component Interactions
+
+![](https://github.com/vikas-k-vijayakumar/AutonomousVehicle/blob/master/Images/TechnicalArchitecture-Interactions.jpg)
+
+The above figure displays the interaction mechanisms between the various technical components
