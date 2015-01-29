@@ -1,4 +1,4 @@
-# Technical Components
+## 4.1 Technical Components
 
 ![](https://github.com/vikas-k-vijayakumar/AutonomousVehicle/blob/master/Images/TechnicalArchitecture-Components.jpg)
 
@@ -39,7 +39,7 @@ The above figure displays the various technical components which play the variou
   - **Front DC Motor** Turns the vehicle to the right when running forward and to the left when running backward, made possible because of mechanical components.
 
 
-# Component Interactions
+## 4.2 Component Interactions
 
 ![](https://github.com/vikas-k-vijayakumar/AutonomousVehicle/blob/master/Images/TechnicalArchitecture-Interactions.jpg)
 
