@@ -11,3 +11,4 @@
 | GNU Octave | 3.2.4 | Used for Neural Network training |
 | Arduino Software | 1.0.6 | Used for development of Arduino sketches |
 | XCTU | 6.1.0 | Used for configuration and testing of XBee |
+| Fritzing | 0.9.1 | Used to design and document the electronic circuits
