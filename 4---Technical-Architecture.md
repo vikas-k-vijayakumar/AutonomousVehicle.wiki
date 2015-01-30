@@ -44,3 +44,15 @@ The above figure displays the various technical components which play the variou
 ![](https://github.com/vikas-k-vijayakumar/AutonomousVehicle/blob/master/Images/TechnicalArchitecture-Interactions.jpg)
 
 The above figure displays the interaction mechanisms between the various technical components
+
+| From | To | Interaction Mechanism |
+| :--- | :--- | :--- |
+| Android Device | Java Desktop Application | |
+| Java Desktop Application (SWT) | Java Desktop Application (Apache Commons Math)| |
+| Java Desktop Application (SWT) | Java Desktop Application (RXTX) | |
+| Java Desktop Application | Octave Application | |
+| Java Desktop Application (RXTX) | Control Transmitter (Arduino) | |
+| Control Transmitter (Arduino) | Control Transmitter (XBee - Router) | |
+| Control Transmitter (XBee - Router) | Control Receiver (XBee - Coordinator) | |
+| Control Receiver (XBee - Coordinator) | Control Receiver (Arduino) | |
+| Control Receiver (Arduino) | Propulsion System | |
