@@ -47,12 +47,12 @@ The above figure displays the interaction mechanisms between the various technic
 
 | From | To | Interaction Mechanism |
 | :--- | :--- | :--- |
-| Android Device | Java Desktop Application | |
-| Java Desktop Application (SWT) | Java Desktop Application (Apache Commons Math)| |
-| Java Desktop Application (SWT) | Java Desktop Application (RXTX) | |
-| Java Desktop Application | Octave Application | |
-| Java Desktop Application (RXTX) | Control Transmitter (Arduino) | |
-| Control Transmitter (Arduino) | Control Transmitter (XBee - Router) | |
-| Control Transmitter (XBee - Router) | Control Receiver (XBee - Coordinator) | |
-| Control Receiver (XBee - Coordinator) | Control Receiver (Arduino) | |
-| Control Receiver (Arduino) | Propulsion System | |
+| Android Device | Java Desktop Application |  TCP Packets transmitted over WIFI network to which both the Android device and Desktop are connected |
+| Java Desktop Application (SWT) | Java Desktop Application (Apache Commons Math)| Intra-Process communication using Java Blocking Queue |
+| Java Desktop Application (SWT) | Java Desktop Application (RXTX) | Intra-Process communication using Java Blocking Queue |
+| Java Desktop Application | Octave Application | File based, Java Desktop Application creates the training file. This is then processed by the Octave application when required |
+| Java Desktop Application (RXTX) | Control Transmitter (Arduino) | Serial communication using RXTX libraries |
+| Control Transmitter (Arduino) | Control Transmitter (XBee - Router) | Serial communication from TX pin of Arduino to 'Data In' pin of XBee |
+| Control Transmitter (XBee - Router) | Control Receiver (XBee - Coordinator) | Radio frequency signals using ZigBee protocol |
+| Control Receiver (XBee - Coordinator) | Control Receiver (Arduino) | Serial communication from 'Data Out' pin of XBee to RX pin of Arduino |
+| Control Receiver (Arduino) | Propulsion System | Electrical signals |
