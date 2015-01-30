@@ -1,1 +1,13 @@
-//ToDo
+| Software | Version | Description |
+| :--- | :--- | :--- |
+| Java Development Kit | 1.6.0.25 |  Used by the Java Desktop Application runtime |
+| Eclipse | 4.2.0 | Used for Java Desktop Application development |
+| SWT(Standard Widget Toolkit) | 4.233 | Used to develop the Java Desktop Application UI |
+| RXTX | - | For Serial communication |
+| Apache Commons Math | 3.3.4 | Used for neural network prediction |
+| Android Studio | 1.0.1 | Used for Android app development |
+| Android SDK | Target Version 21, Min Version 14 | Used by the Android app runtime |
+| Java Development Kit | 1.7 | Used by the Android app runtime |
+| GNU Octave | 3.2.4 | Used for Neural Network training |
+| Arduino Software | 1.0.6 | Used for development of Arduino sketches |
+| XCTU | 6.1.0 | Used for configuration and testing of XBee |
