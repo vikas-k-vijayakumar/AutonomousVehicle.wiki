@@ -3,7 +3,7 @@
 | Java Development Kit | 1.6.0.25 |  Used by the Java Desktop Application runtime |
 | Eclipse | 4.2.0 | Used for Java Desktop Application development |
 | SWT(Standard Widget Toolkit) | 1.7.0 | Used to develop the Java Desktop Application UI. Can be downloaded from http://download.eclipse.org/windowbuilder/WB/release/R201406251200/4.4/ |
-| RXTX | - | For Serial communication |
+| RXTX | 2.1 | For Serial communication, see http://rxtx.qbang.org/wiki |
 | Apache Commons Math | 3.3.4 | Used for neural network prediction |
 | Android Studio | 1.0.1 | Used for Android app development |
 | Android SDK | Target Version 21, Min Version 14 | Used by the Android app runtime |
