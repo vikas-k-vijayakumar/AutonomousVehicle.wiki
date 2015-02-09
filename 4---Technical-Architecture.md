@@ -45,14 +45,14 @@ The above figure displays the various technical components which play the variou
 
 The above figure displays the interaction mechanisms between the various technical components
 
-| From | To | Interaction Mechanism |
-| :--- | :--- | :--- |
-| Android Device | Java Desktop Application |  TCP Packets transmitted over WIFI network to which both the Android device and Desktop are connected |
-| Java Desktop Application (SWT) | Java Desktop Application (Apache Commons Math)| Intra-Process communication using Java Blocking Queue |
-| Java Desktop Application (SWT) | Java Desktop Application (RXTX) | Intra-Process communication using Java Blocking Queue |
-| Java Desktop Application | Octave Application | File based, Java Desktop Application creates the training file. This is then processed by the Octave application when required |
-| Java Desktop Application (RXTX) | Control Transmitter (Arduino) | Serial communication using RXTX libraries |
-| Control Transmitter (Arduino) | Control Transmitter (XBee - Router) | Serial communication from TX pin of Arduino to 'Data In' pin of XBee |
-| Control Transmitter (XBee - Router) | Control Receiver (XBee - Coordinator) | Radio frequency signals using ZigBee protocol |
-| Control Receiver (XBee - Coordinator) | Control Receiver (Arduino) | Serial communication from 'Data Out' pin of XBee to RX pin of Arduino |
-| Control Receiver (Arduino) | Propulsion System | Electrical signals |
+| From | To | Interaction Mechanism | Data Format
+| :--- | :--- | :--- | :--- |
+| Android Device | Java Desktop Application |  TCP Packets transmitted over WIFI network to which both the Android device and Desktop are connected | Primitive data formats. The following information will be written into the data stream sequentially and can be considered as a single Sensor Data Packet: FrameWidth (Integer), FrameHeight (Integer), PixelDepth (Integer), PixelArray (Byte Array, contains FrameWidth * FrameHeight grayscale values for the frame/image) |
+| Java Desktop Application (SWT) | Java Desktop Application (Apache Commons Math)| Intra-Process communication using Java Blocking Queue |  |
+| Java Desktop Application (SWT) | Java Desktop Application (RXTX) | Intra-Process communication using Java Blocking Queue | Instances of object of type 'ControlMessage'. the only available object property is 'steeringDirection' |
+| Java Desktop Application | Octave Application | File based, Java Desktop Application creates the training file. This is then processed by the Octave application when required | File has CSV format. Each pixel in the frame transmitted by the sensor is represented by one column and has its grayscale value. he last column is the SteeringDirection or Navigational command supplied by the human |
+| Java Desktop Application (RXTX) | Control Transmitter (Arduino) | Serial communication using RXTX libraries | - |
+| Control Transmitter (Arduino) | Control Transmitter (XBee - Router) | Serial communication from TX pin of Arduino to 'Data In' pin of XBee | - |
+| Control Transmitter (XBee - Router) | Control Receiver (XBee - Coordinator) | Radio frequency signals using ZigBee protocol | Primitive data type representing SteeringDirection transmitted over radio frequency |
+| Control Receiver (XBee - Coordinator) | Control Receiver (Arduino) | Serial communication from 'Data Out' pin of XBee to RX pin of Arduino | - |
+| Control Receiver (Arduino) | Propulsion System | Electrical signals | - |
